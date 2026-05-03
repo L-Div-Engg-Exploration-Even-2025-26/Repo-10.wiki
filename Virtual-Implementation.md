@@ -4,11 +4,11 @@
 
 Flow Chat-
 
-<img width="843" height="1264" alt="Flow chat" src="https://github.com/user-attachments/assets/eb9392f0-2f38-4521-8dc9-4793ce2b1f0f" />
+<img width="1407" height="768" alt="flow chat0 1" src="https://github.com/user-attachments/assets/bde3ca97-dd0f-421a-9f22-c30d1360c0b7" />
 
 Ciecuit Diagram-
 
-<img width="1024" height="683" alt="3D diagram0 1" src="https://github.com/user-attachments/assets/bb68f9ca-ea14-4186-ad61-a3d496dc47c3" />
+<img width="1382" height="752" alt="esp32" src="https://github.com/user-attachments/assets/5b1a38f3-ca21-4d8f-84b5-bf83fa66e436" />
 
 
 3D Diagram-
